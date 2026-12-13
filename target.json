@@ -1,0 +1,18 @@
+{
+    "include": [
+        {
+            "keyboard": "oreno58",
+            "keymap": "vial",
+            "target": "uf2",
+            "flags": "EXTRAFLAGS=\"-DINIT_EE_HANDS_LEFT\"",
+            "name": "oreno58_vial_left"
+        },
+        {
+            "keyboard": "oreno58",
+            "keymap": "vial",
+            "target": "uf2",
+            "flags": "EXTRAFLAGS=\"-DINIT_EE_HANDS_RIGHT\"",
+            "name": "oreno58_vial_right"
+        }
+    ]
+}
